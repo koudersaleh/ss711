@@ -1,0 +1,11 @@
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\bin\Debug\مشروع رسائل الخراج والادخال.exe.config
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\bin\Debug\مشروع رسائل الخراج والادخال.exe
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\bin\Debug\مشروع رسائل الخراج والادخال.pdb
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\bin\Debug\مشروع رسائل الخراج والادخال.xml
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\obj\Debug\مشروع رسائل الخراج والادخال.vbprojResolveAssemblyReference.cache
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\obj\Debug\مشروع_رسائل_الخراج_والادخال.Form1.resources
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\obj\Debug\مشروع_رسائل_الخراج_والادخال.Resources.resources
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\obj\Debug\مشروع رسائل الخراج والادخال.vbproj.GenerateResource.Cache
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\obj\Debug\مشروع رسائل الخراج والادخال.exe
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\obj\Debug\مشروع رسائل الخراج والادخال.xml
+c:\users\lenovo\documents\visual studio 2015\Projects\مشروع رسائل الخراج والادخال\مشروع رسائل الخراج والادخال\obj\Debug\مشروع رسائل الخراج والادخال.pdb
